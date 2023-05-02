@@ -1,0 +1,1 @@
+This Wiki serves as a hub for best practices and guidelines for GitHub-based collaboration for Texas WW project members. 
